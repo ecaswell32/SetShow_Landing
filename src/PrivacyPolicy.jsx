@@ -99,7 +99,7 @@ export const PrivacyPolicy = ({ onBack, onNavigate }) => {
             </h2>
             <div className="space-y-4 text-gray-300">
               <p>
-                If you choose to connect your Google account or import a call sheet from Google Drive, SetShow requests file-level Google Drive access (<code className="text-white">drive.file</code>) via the Google Picker solely to let you select and import the specific file you choose into your SetShow production.
+                If you choose to connect your Google account or import a call sheet from Google Drive, SetShow requests read-only Google Drive access (<code className="text-white">drive.readonly</code>) solely to list your compatible call sheet files and import the specific file you select into your SetShow production.
               </p>
               <p>
                 SetShow uses Google user data strictly to provide and improve this user-facing call sheet import functionality. SetShow does <strong className="text-white font-semibold">not</strong> use Google user data for advertising, marketing, user profiling, or training generalized artificial intelligence or machine learning models, and does <strong className="text-white font-semibold">not</strong> allow humans to read your Google Drive data except with your explicit consent for support, for security purposes, or to comply with applicable law.
