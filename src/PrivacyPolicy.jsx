@@ -32,7 +32,7 @@ export const PrivacyPolicy = ({ onBack, onNavigate }) => {
             Privacy Policy
           </h1>
           <p className="text-gray-400 text-sm">
-            Last updated: May 20, 2026
+            Last updated: December 1, 2026
           </p>
         </div>
 
@@ -92,26 +92,53 @@ export const PrivacyPolicy = ({ onBack, onNavigate }) => {
             </ul>
           </section>
 
+          {/* Google User Data & Limited Use */}
+          <section>
+            <h2 className="text-xl sm:text-2xl font-bold text-white mb-4">
+              Google User Data &amp; Limited Use
+            </h2>
+            <div className="space-y-4 text-gray-300">
+              <p>
+                If you choose to connect your Google account or import a call sheet from Google Drive, SetShow requests file-level Google Drive access (<code className="text-white">drive.file</code>) via the Google Picker solely to let you select and import the specific file you choose into your SetShow production.
+              </p>
+              <p>
+                SetShow uses Google user data strictly to provide and improve this user-facing call sheet import functionality. SetShow does <strong className="text-white font-semibold">not</strong> use Google user data for advertising, marketing, user profiling, or training generalized artificial intelligence or machine learning models, and does <strong className="text-white font-semibold">not</strong> allow humans to read your Google Drive data except with your explicit consent for support, for security purposes, or to comply with applicable law.
+              </p>
+              <p>
+                SetShow&apos;s use and transfer to any other app of information received from Google APIs will adhere to the{' '}
+                <a
+                  href="https://developers.google.com/terms/api-data-user-data-policy"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="text-[#ff4a23] hover:underline font-medium"
+                >
+                  Google API Services User Data Policy
+                </a>
+                , including the Limited Use requirements.
+              </p>
+            </div>
+          </section>
+
           {/* How we share information */}
           <section>
             <h2 className="text-xl sm:text-2xl font-bold text-white mb-4">
               How we share information
             </h2>
             <p className="mb-3 text-gray-300">
-              We do not sell your personal information. We may share information in these circumstances:
+              We do not sell your personal information or Google user data. We may share information in these circumstances:
             </p>
             <ul className="list-disc pl-6 space-y-2.5 text-gray-300">
               <li>
                 <strong className="text-white font-semibold">Within your production:</strong> Information you add to a production (schedules, crew lists, messages) is visible to other members you invite or who join that production.
               </li>
               <li>
-                <strong className="text-white font-semibold">Service providers:</strong> We use trusted vendors for hosting, email delivery, file storage, and analytics who process data on our behalf under contractual obligations.
+                <strong className="text-white font-semibold">Service providers:</strong> We use trusted vendors for hosting, email delivery, file storage, and analytics who process data on our behalf under contractual obligations. Google user data obtained through Google APIs is never shared with third-party analytics providers and is only processed by infrastructure providers strictly as necessary to import the file you selected.
               </li>
               <li>
                 <strong className="text-white font-semibold">Legal requirements:</strong> We may disclose information if required by law or to protect the rights, safety, and security of users and the Service.
               </li>
               <li>
-                <strong className="text-white font-semibold">Business transfers:</strong> If we are involved in a merger, acquisition, or sale of assets, your information may transfer as part of that transaction.
+                <strong className="text-white font-semibold">Business transfers:</strong> If we are involved in a merger, acquisition, or sale of assets, your information may transfer as part of that transaction, subject to the same privacy commitments and Google API Services User Data Policy Limited Use requirements.
               </li>
             </ul>
           </section>
